@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|c:\\users\\nicod\\nicolasdenaday_parcial2_medievalmadness\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\scenefader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scenefader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explosion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\levelobjective.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelobjective.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\mainmenu\\pausemenumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu\\pausemenumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\assets\\scripts\\mainmenu\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD7C3D86-9277-6593-7177-C0882445C820}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemySpawner.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemySpawner.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:25:54.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Explosion.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Explosion.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Explosion.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Explosion.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Explosion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:32:23.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnemyProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\EnemyProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyProjectile.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\EnemyProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyProjectile.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:17:06.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Arrow.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Arrow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Arrow.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Arrow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Arrow.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T19:08:36.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LevelObjective.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\LevelObjective.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelObjective.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\LevelObjective.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelObjective.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:36:54.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SceneFader.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\SceneFader.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SceneFader.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\SceneFader.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SceneFader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T21:32:45.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwOsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T21:04:27.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T21:04:20.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAKQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:57:46.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PauseMenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\MainMenu\\PauseMenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu\\PauseMenuManager.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\MainMenu\\PauseMenuManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu\\PauseMenuManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T19:21:14.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "ToolTip": "C:\\Users\\nicod\\NicolasDenaday_Parcial2_MedievalMadness\\Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T18:59:38.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nicod\\Parcial1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|c:\\users\\nicod\\parcial1\\assets\\scripts\\gamecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|c:\\users\\nicod\\parcial1\\assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|C:\\Users\\nicod\\Parcial1\\assets\\scripts\\mainmenu\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|C:\\Users\\nicod\\Parcial1\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|C:\\Users\\nicod\\Parcial1\\assets\\scripts\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|C:\\Users\\nicod\\Parcial1\\assets\\scripts\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{284CEA7E-A0BD-6E40-68B1-8ADA09ABA40F}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameControler.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\GameControler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameControler.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\GameControler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameControler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T20:04:57.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu\\MainMenuController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T19:47:16.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemySpawner.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemySpawner.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T17:05:17.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAANUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T16:05:07.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwGcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T22:21:27.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Arrow.cs",
+              "DocumentMoniker": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Arrow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Arrow.cs",
+              "ToolTip": "C:\\Users\\nicod\\Parcial1\\Assets\\Scripts\\Arrow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Arrow.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T22:06:04.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
